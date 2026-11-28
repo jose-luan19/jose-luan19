@@ -41,7 +41,8 @@ I work across backend and frontend technologies, with a focus on the .NET ecosys
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" alt="SQL Server" />
   <img src="https://skillicons.dev/icons?i=mongodb" />
-  <img src="https://skillicons.dev/icons?i=docker,git,githubactions" />
+  </br>
+  <img src="https://skillicons.dev/icons?i=docker,rabbitmq,git,githubactions" />
 </p>
 
 ---
@@ -49,8 +50,8 @@ I work across backend and frontend technologies, with a focus on the .NET ecosys
 ### Featured Projects
 
 <p align="left">
-  <a href="https://github.com/jose-luan19/EncryptionWith.NET">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jose-luan19&repo=EncryptionWith.NET&theme=github_dark&hide_border=true" />
+  <a href="https://github.com/jose-luan19/whatsapp-backend">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jose-luan19&repo=whatsapp-backend&theme=github_dark&hide_border=true" />
   </a>
   <a href="https://github.com/jose-luan19/aluracord-dbz">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=jose-luan19&repo=aluracord-dbz&theme=github_dark&hide_border=true" />
